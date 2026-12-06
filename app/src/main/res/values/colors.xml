@@ -1,10 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="purple_200">#FFBB86FC</color>
-    <color name="purple_500">#FF6200EE</color>
-    <color name="purple_700">#FF3700B3</color>
-    <color name="teal_200">#FF03DAC5</color>
-    <color name="teal_700">#FF018786</color>
-    <color name="black">#FF000000</color>
+    <color name="medi_blue">#2563EB</color>
+    <color name="medi_blue_dark">#1D4ED8</color>
+    <color name="medi_blue_light">#EFF6FF</color>
+    <color name="medi_blue_border">#93C5FD</color>
+    <color name="medi_footer_bg">#2B618C</color>
+    <color name="medi_footer_bottom_bg">#225075</color>
+    <color name="medi_green_available">#16A34A</color>
+    <color name="medi_red_action">#EF4444</color>
+    <color name="medi_background">#F8FAFC</color>
+    <color name="medi_surface">#FFFFFF</color>
+    <color name="medi_text_primary">#1E293B</color>
+    <color name="medi_text_secondary">#64748B</color>
+    <color name="medi_border">#E2E8F0</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
 </resources>
